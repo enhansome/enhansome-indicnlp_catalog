@@ -293,7 +293,7 @@ Benchmarks spanning multiple tasks.
 
 ### <a name='HateSpeech'></a>Hate Speech and Offensive Comments
 
-* [Fear Speech in Indian WhatsApp Groups, 2021](https://github.com/punyajoy/Fear-speech-analysis) ⭐ 26 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2023-03-27
+* [Fear Speech in Indian WhatsApp Groups, 2021](https://github.com/punyajoy/Fear-speech-analysis) ⭐ 27 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2023-03-27
 * [Bengali Hate Speech - Classification Benchmark, 2020](https://github.com/rezacsedu/BengFastText) ⭐ 21 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2021-07-26: 1.5k sentences
 * [Roman Urdu Offensive Language Detection, 2020](https://github.com/haroonshakeel/roman_urdu_hate_speech) ⭐ 18 | 🐛 1 | 📅 2021-09-03: 10k tweets, can also used for Hindi, ([Paper](https://www.aclweb.org/anthology/2020.emnlp-main.197))
 * [HateCheckHIn](https://github.com/hate-alert/HateCheckHIn) ⭐ 6 | 🐛 0 | 📅 2022-05-07: An evaluation dataset for Hindi Hate Speech Detection Models having a total of 34 functionalities out of which 28 functionalities are monolingual and the remaining 6 are multilingual. Hindi is used as the base language. Described in [this paper](http://www.lrec-conf.org/proceedings/lrec2022/pdf/2022.lrec-1.575.pdf).
@@ -398,7 +398,7 @@ Benchmarks spanning multiple tasks.
 * [BERT Multilingual](https://github.com/google-research/bert) ⚠️ Archived: BERT model trained on Wikipedias of many languages (including major Indic languages).
 * [LASER3](https://github.com/facebookresearch/fairseq/tree/nllb#laser3-encoder-models) ⚠️ Archived: Encoder models suitable for sentence retrieval tasks supporting 200 languages (including 27 Indic languges).
 * [iNLTK](https://github.com/goru001/inltk) ⭐ 838 | 🐛 39 | 🌐 Python | 📅 2024-01-20: ULMFit and TransformerXL pre-trained embeddings for many languages trained on Wikipedia and some News articles.
-* [BanglaBERT](https://github.com/csebuetnlp/banglabert) ⭐ 261 | 🐛 0 | 🌐 Python | 📅 2026-10-20: Language Model Pretraining and Benchmarks for Low-Resource Language Understanding Evaluation in Bangla. Described in [this paper](https://arxiv.org/abs/2101.00204).
+* [BanglaBERT](https://github.com/csebuetnlp/banglabert) ⭐ 262 | 🐛 0 | 🌐 Python | 📅 2026-10-20: Language Model Pretraining and Benchmarks for Low-Resource Language Understanding Evaluation in Bangla. Described in [this paper](https://arxiv.org/abs/2101.00204).
 * [Bangla-BERT-Base](https://github.com/sagorbrur/bangla-bert) ⭐ 87 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-04-29: Bengali BERT model trained on Bengali wikipedia and OSCAR datasets.
 * [AI4Bharat IndicBERT](https://ai4bharat.iitm.ac.in/indic-bert): Multilingual ALBERT based embeddings spanning 12 languages for Natural Language Understanding (including Indian English).
 * [AI4Bharat IndicBART](https://ai4bharat.iitm.ac.in/indic-bart): A multilingual,sequence-to-sequence pre-trained model based on the mBART architecture focusing on 11 Indic languages and English for Natural Language Generation of Indic Languages. Described in [this paper](https://arxiv.org/abs/2109.02903).
@@ -491,10 +491,10 @@ Pointers to language-specific NLP resource catalogs
 
 * [Nepali](https://github.com/amitness/ml-datasets) ⭐ 193 | 🐛 0 | 📅 2023-05-13
 * [Urdu](https://github.com/urduhack/awesome-urdu) ⭐ 82 | 🐛 5 | 📅 2021-05-11
-* [Odia](https://github.com/shantipriyap/Odia-NLP-Resource-Catalog) ⭐ 33 | 🐛 0 | 📅 2026-10-06
+* [Odia](https://github.com/shantipriyap/Odia-NLP-Resource-Catalog) ⭐ 33 | 🐛 1 | 📅 2026-10-06
 * [Sinhala](https://lknlp.github.io): [\[git repo\]](https://github.com/lknlp/lknlp.github.io) ⭐ 18 | 🐛 5 | 🌐 HTML | 📅 2023-12-23
 * [Tamil](https://narvidhai.github.io/tamil-nlp-catalog/)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

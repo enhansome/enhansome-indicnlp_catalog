@@ -1784,7 +1784,7 @@
                 "open_issues": 1,
                 "owner": "hate-alert",
                 "repo": "Fear-speech-analysis",
-                "stars": 26,
+                "stars": 27,
                 "topics": [
                   "dataset",
                   "facebook-ads",
@@ -2721,7 +2721,7 @@
                 "open_issues": 0,
                 "owner": "csebuetnlp",
                 "repo": "banglabert",
-                "stars": 261,
+                "stars": 262,
                 "topics": [
                   "bangla-language-processing",
                   "bangla-natural-language-processing",
@@ -3151,7 +3151,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-10-06T19:28:35Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "shantipriyap",
             "repo": "Odia-NLP-Resource-Catalog",
             "stars": 33,
@@ -3185,7 +3185,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:38:44.159Z",
+    "last_updated": "2026-11-28T20:35:08.542Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collaborative catalog of NLP resources for Indic languages",
