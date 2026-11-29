@@ -51,7 +51,7 @@
             "open_issues": 39,
             "owner": "goru001",
             "repo": "inltk",
-            "stars": 838,
+            "stars": 837,
             "topics": [
               "data-augmentation",
               "deep-learning",
@@ -129,7 +129,7 @@
             "open_issues": 0,
             "owner": "sagorbrur",
             "repo": "bnlp",
-            "stars": 314,
+            "stars": 315,
             "topics": [
               "bangla",
               "bangla-nlp",
@@ -166,7 +166,7 @@
             "id": 93286921,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T00:43:05Z",
+            "last_commit": "2026-11-29T08:19:12Z",
             "open_issues": 8,
             "owner": "indic-transliteration",
             "repo": "indic_transliteration_py",
@@ -901,7 +901,7 @@
                 "open_issues": 49,
                 "owner": "facebookresearch",
                 "repo": "LASER",
-                "stars": 3656,
+                "stars": 3657,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:39:55.591Z"
@@ -1518,7 +1518,7 @@
                 "open_issues": 39,
                 "owner": "goru001",
                 "repo": "inltk",
-                "stars": 838,
+                "stars": 837,
                 "topics": [
                   "data-augmentation",
                   "deep-learning",
@@ -2549,7 +2549,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32207,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -2665,7 +2665,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32207,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -2690,7 +2690,7 @@
                 "open_issues": 39,
                 "owner": "goru001",
                 "repo": "inltk",
-                "stars": 838,
+                "stars": 837,
                 "topics": [
                   "data-augmentation",
                   "deep-learning",
@@ -2886,7 +2886,7 @@
                 "open_issues": 1351,
                 "owner": "facebookresearch",
                 "repo": "fairseq",
-                "stars": 32207,
+                "stars": 32209,
                 "topics": [
                   "artificial-intelligence",
                   "python",
@@ -3185,7 +3185,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:35:08.542Z",
+    "last_updated": "2026-11-29T20:54:41.426Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collaborative catalog of NLP resources for Indic languages",
